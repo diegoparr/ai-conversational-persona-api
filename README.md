@@ -2,10 +2,7 @@
 
 A NestJS REST API that retrieves a Last.fm user's listening history and music profile. It provides recent tracks, top artists, the currently playing track, and a combined music profile that other applications can consume.
 
-> **Current scope:** Despite the repository name, the current implementation does not generate AI or conversational persona responses. It currently exposes Last.fm music data only.
-
-## Features
-
+> **Next Steps:** Implement an LLM orchestration layer that takes a configurable persona prompt and structured output schema to generate context-aware conversational responses and music profile insights for external game clients and applications.
 - Retrieve a user's recent tracks.
 - Retrieve top artists for a selected time period.
 - Check whether a track is currently playing.
